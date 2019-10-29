@@ -1,6 +1,6 @@
 ## Bienvenue sur mon gestionnaire générique de ressource !
 
-Ce projet a été fait dans le cadre de mon projet de bachelor. Vous pouvez retrouvé à cette adresse une vidéo de présentation des fonctionnalités de cette application :
+Ce projet a été fait dans le cadre de mon projet de bachelor. Vous pouvez retrouver à cette adresse une vidéo de présentation des fonctionnalités de cette application :
 
 * **[Vidéo de présentation](https://www.youtube.com/watch?v=r8qPCbpqb40)**
 
